@@ -15,6 +15,8 @@
 
   var SOCIALS = [
     { name: 'YouTube', href: 'https://www.youtube.com/@thedevatlas/videos', icon: 'assets/icons/youtube.png' },
+    { name: 'Instagram', href: 'https://www.instagram.com/thedevatlas/',    icon: 'assets/icons/instagram.svg' },
+    { name: 'TikTok',    href: 'https://www.tiktok.com/@thedevatlas',          icon: 'assets/icons/tiktok.svg' },
     { name: 'GitHub',  href: 'https://github.com/TheDevAtlas',              icon: 'assets/icons/github.png' },
     { name: 'Discord', href: 'https://discord.com/invite/BUEZUdaeWJ',       icon: 'assets/icons/discord.png' },
     { name: 'Steam',   href: 'https://steamcommunity.com/id/thedevatlas',   icon: 'assets/icons/steam.png' }
